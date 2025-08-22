@@ -1,7 +1,5 @@
 # Delayed::Web for Delayed::Job
 
-[![Build Status](https://travis-ci.org/tatey/delayed-web.svg?branch=master)](https://travis-ci.org/tatey/delayed-web)
-
 A rails engine that provides a simple web interface for exposing the
 [Delayed::Job](https://github.com/collectiveidea/delayed_job) queue.
 
